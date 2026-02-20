@@ -1,10 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
 body {
@@ -37,7 +37,8 @@ nav ul li a:hover {
 }
 
 .hero {
-  background: url('https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+  background: url("https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1950&q=80")
+    center/cover no-repeat;
   height: 100vh;
   display: flex;
   align-items: center;
@@ -84,20 +85,20 @@ nav ul li a:hover {
 }
 
 .about-banner {
-  background-image: url('https://images.unsplash.com/photo-1591214896508-22fc74d84a75?auto=format&fit=crop&w=1950&q=80');
+  background-image: url("https://images.unsplash.com/photo-1591214896508-22fc74d84a75?auto=format&fit=crop&w=1950&q=80");
 }
 
 .menu-banner {
-  background-image: url('https://images.unsplash.com/photo-1562613498-8abe16e8373b?auto=format&fit=crop&w=1950&q=80');
+  background-image: url("https://images.unsplash.com/photo-1562613498-8abe16e8373b?auto=format&fit=crop&w=1950&q=80");
 }
 
 .contact-banner {
-  background-image: url('https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1950&q=80');
+  background-image: url("https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=1950&q=80");
 }
 
 section {
   padding: 50px 20px;
-  max-width: 900px; 
+  max-width: 900px;
   margin: auto;
 }
 
@@ -140,4 +141,15 @@ footer {
   padding: 20px 0;
   font-size: 0.9rem;
   margin-top: 30px;
+}
+
+.hidden{
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.show{
+  opacity: 1;
+  transform: translateY(0)
 }

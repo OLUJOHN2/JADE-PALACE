@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jade Palace | Contact</title>
-  <link rel="stylesheet" href="stle.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="banner contact-banner">
@@ -29,6 +29,10 @@
       <label for="email">Email:</label>
       <input type="email" id="email" name="email" required />
 
+      <label for="tel">Phone Number:</label>
+      <input type="tel" id="email" name="tel" required />
+
+
       <label for="message">Message:</label>
       <textarea id="message" name="message" rows="5" required></textarea>
 
@@ -37,7 +41,9 @@
   </section>
 
   <footer>
-    <p>&copy; 2025 Jade Palace. All Rights Reserved.</p>
+    <p>&copy; <span id="year"></span> Jade Palace. All Rights Reserved.</p>
   </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
